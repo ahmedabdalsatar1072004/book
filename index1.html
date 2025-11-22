@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+ <head>
+  <meta charset="utf-8"/>
+  <title> book store </title>
+  <meta name="description" content="this is our book store"./>
+  <style>
+  body {
+    /* التوسيط السحري: */
+    display: flex;         /* تفعيل نظام Flexbox */
+    justify-content: center; /* توسيط أفقي */
+    align-items: center;   /* توسيط عمودي */
+    min-height: 100vh;     /* يضمن أن الجسم يملأ ارتفاع الشاشة بالكامل */
+    flex-direction: column; /* ترتيب العناصر عمودياً (العنوان ثم الفورم) */
+    margin: 0;             /* إزالة الهوامش الافتراضية */
+    background-color: rgb(159, 222, 251); /* اللون الذي اخترته */
+    font-family: Arial, sans-serif; /* اختيار خط مناسب */
+  }
+
+  /* تنسيق الحاوية الرئيسية لجعلها تبدو منظمة */
+  .container {
+    width: 90%;
+    max-width: 450px; /* تحديد عرض مناسب للحاوية */
+    padding: 30px;
+    background-color: white; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* إضافة ظل خفيف */
+    text-align: center; /* توسيط النصوص داخل الحاوية */
+  }
+  
+  /* تنسيق حقول الإدخال والزراير */
+  input[type="text"],
+  input[type="password"],
+  input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  label {
+      display: block; /* لجعل التسمية تأخذ سطرًا كاملاً */
+      text-align: left; /* جعل النص يبدأ من اليسار */
+      font-weight: bold;
+      margin-bottom: 5px;
+  }
+  
+  /* تنسيق الأزرار (Save/Reset) */
+  input[type="submit"],
+  input[type="reset"] {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+  }
+
+</style>
+ <img src="pngtree-pile-of-old-books-on-a-wooden-table-picture-image_2477930" alt="">
+ </head>
+ <body>
+  
+  <div class="container"> 
+   <h1> book store </h1>
+   <p> this is my store, Welcome</p>
+  
+   <form>
+    <div>
+      <label>username</label>
+      <input type="text" required placeholder="username">
+    </div>
+
+    <div>
+      <label>subject</label>
+      <input type="text" >
+    </div>
+
+    <div>
+      <label>password</label>
+      <input type="password" required placeholder="write A complex password">
+    </div>
+
+    <div>
+     <label>email</label>
+     <input type="email" required placeholder="write A valid email" value="tito@">
+    </div>
+
+    <input type="reset" value="reset">
+    <input type="submit" value="save">
+   </form>
+   
+  </div> 
+ </body>
+</html>    
